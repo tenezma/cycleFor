@@ -37,19 +37,19 @@ public class Main {
         int total = 0;
         for (int i = 1; i <= 12; i++) {
             total = total + deposit;
-            System.out.println("Месяц " + i + " , сумма накопленийравна " + total + " рублей");
+            System.out.println("Месяц " + i + " , сумма накоплений равна " + total + " рублей");
         }
         //9
         float deposit1 = 29000f;
         float total1 = 0f;
         for (int i = 1; i <= 12; i++) {
-            total1 = total1*1.12f;
+            total1 = total1 * 1.12f;
             total1 = total1 + deposit1;
-            System.out.println("Месяц " + i + " , сумма накопленийравна " + total1 + " рублей");
+            System.out.println("Месяц " + i + " , сумма накоплений равна " + total1 + " рублей");
         }
         //10
-        for(int i=1;i<=10;i++){
-            System.out.println("2*"+i+"="+2*i);
+        for (int i = 1; i <= 10; i++) {
+            System.out.println("2*" + i + "=" + 2 * i);
         }
     }
 }
