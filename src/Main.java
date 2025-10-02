@@ -47,5 +47,9 @@ public class Main {
             total1 = total1 + deposit1;
             System.out.println("Месяц " + i + " , сумма накопленийравна " + total1 + " рублей");
         }
+        //10
+        for(int i=1;i<=10;i++){
+            System.out.println("2*"+i+"="+2*i);
+        }
     }
 }
